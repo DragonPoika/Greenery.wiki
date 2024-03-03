@@ -3,10 +3,10 @@ They are sorted alphabetically below.
 
 ***
 
-- [Bee Pop](github.com/DragonPoika/Greenery/wiki/Bee-Pop)
+- [Bee Pop](https://github.com/DragonPoika/Greenery/wiki/Bee-Pop)
 - [Butterfly Net](https://github.com/DragonPoika/Greenery/wiki/Butterfly-Net)
-- [Cactus Fruit](github.com/DragonPoika/Greenery/wiki/Cactus-Fruit)
-- [Cave Carrot](github.com/DragonPoika/Greenery/wiki/Cave-Carrot)
+- [Cactus Fruit](https://github.com/DragonPoika/Greenery/wiki/Cactus-Fruit)
+- [Cave Carrot](https://github.com/DragonPoika/Greenery/wiki/Cave-Carrot)
 - [Choco Muffin](github.com/DragonPoika/Greenery/wiki/Choco-Muffin)
 - [Crystallized Beet](github.com/DragonPoika/Greenery/wiki/Crystallized-Beetroot)
   - [Enchanted Crystallized Beetroot](github.com/DragonPoika/Greenery/wiki/Crystallized-Beetroot#Enchanted-Crystallized-Beetroot)
