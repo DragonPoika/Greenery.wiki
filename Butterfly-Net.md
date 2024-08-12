@@ -1,4 +1,4 @@
-Butterfly net is a tool used to catch [butterflies](github.com/DragonPoika/Greenery/wiki/Butterfly). It has no durability.
+Butterfly net is a tool used to catch [butterflies](github.com/DragonPoika/Greenery/wiki/Butterflies). It has 64 durability.
 <img src="https://github.com/DragonPoika/Greenery/assets/79696015/2dca6e5c-6870-4566-b343-870b172ba660" align="right">
 
 
