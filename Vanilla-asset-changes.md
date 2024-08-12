@@ -15,4 +15,5 @@ Flower pots have been changed to better match the item texture.
 ## Model changes
 ### Pitcher plant
 As the community has wanted since the addition of pitcher plants, in Greenery they have a 3D block model instead of the cross model.
-![2024-03-08_20 19 39](https://github.com/DragonPoika/Greenery/assets/79696015/a069d492-6e60-410c-bae5-45a7840aa3e3)
+![2024-08-12_16 44 56](https://github.com/user-attachments/assets/77455564-6d3e-4fec-a36f-b37e183efddd)
+
